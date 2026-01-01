@@ -1,0 +1,147 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deep Preset - Man M. Ho</title>
+<link rel="stylesheet" type="text/css" href="css/styles.css">
+</head>
+<table width="80%" style="margin-left: auto;  margin-right: auto; table-layout:fixed;">
+	<tbody>
+		<tr>
+			<td>
+				<h1>Deep Preset: <br> Blending and Retouching Photos with Color Style Transfer</h1>
+				<table width="90%" style="margin-left: auto;  margin-right: auto; table-layout:fixed;">
+					<tbody>
+						<tr>
+							<td>
+							<span style="font-size: 24px;"><a href="https://minhmanho.github.io/"><b>Man M. Ho</b></a></span>
+							</td>
+
+							<td>
+							<span style="font-size: 24px;"><a href="https://www.zhou-lab.info/jinjia-zhou"><b>Jinjia Zhou</b></a></span>
+							</td>
+						</tr>
+					</tbody>
+				</table>
+				<table width="90%" style="margin-left: auto;  margin-right: auto; table-layout:fixed;">
+					<tbody>
+						<tr>
+							<td>
+								<br>
+								Hosei Univerisity, Tokyo, Japan
+								<br>
+								<br>
+							</td>
+						</tr>
+				</tbody>
+				</table>
+
+				<table width="90%" style="margin-left: auto;  margin-right: auto; table-layout:fixed;">
+					<tbody><tr>
+					<td>
+						<a href="https://arxiv.org/abs/2007.10701">[Paper]</a>
+					</td>
+					<td>
+						<a href="https://openaccess.thecvf.com/content/WACV2021/supplemental/Ho_Deep_Preset_Blending_WACV_2021_supplemental.pdf">[Supplemental Document]</a>
+					</td>
+					<td>
+						<a href="https://drive.google.com/file/d/1hF7clPr6jitjDRBCJCiMwTlYjDEknO8P/view?usp=sharing">[Supplemental Video]</a>
+					</td>
+					<td>
+						<a href="https://github.com/minhmanho/deep_preset">[Code]</a>
+					</td>
+					<td>
+						<a href="https://drive.google.com/file/d/1WHt3rPXd-FiUOj_Xnb7tQnQJoXAQY9zz/view?usp=sharing">[5-min Presentation]</a>
+					</td>
+					<td>
+						<a href="https://drive.google.com/file/d/1B4aaP-EWIC5zkd35yw-VXiSlWgkJ87o-/view?usp=sharing">[Slides]</a>
+					</td>
+					
+					</tr></tbody>
+				</table>
+				<br>
+				In Proceedings of the <b>Winter Conference on Applications of Computer Vision (WACV)</b>, 2021
+				<br>
+				<br>
+				<img src="images/intro_1.gif" width=100%/>
+				<img src="images/intro_2.gif" width=100%/>
+				<hr>
+			</td>
+		</tr>
+
+		<tr>
+			<td style="text-align: justify;">
+				<h2>Abstract</h2>
+				<br>
+				End-users, without knowledge in photography, desire to beautify their photos to have a similar color style 
+				as a well-retouched reference.
+				However, the definition of style in recent image style transfer works is inappropriate. 
+				They usually synthesize undesirable results due to transferring exact colors to the wrong destination.
+				It becomes even worse in sensitive cases such as portraits.
+				In this work, we concentrate on learning low-level image transformation, especially color-shifting methods, 
+				rather than mixing contextual features, then present a novel scheme to train color style transfer with ground-truth.
+				Furthermore, we propose a color style transfer named Deep Preset.
+				It is designed to 1) generalize the features representing the color transformation from content with natural 
+				colors to retouched reference, then blend it into the contextual features of content, 2) predict hyper-parameters 
+				(settings or preset) of the applied low-level color transformation methods, 3) stylize content to have a similar 
+				color style as reference. We script Lightroom, a powerful tool in editing photos, to generate 600,000 training 
+				samples using 1,200 images from the Flick2K dataset and 500 user-generated presets with 69 settings. Experimental 
+				results show that our Deep Preset outperforms the previous works in color style transfer quantitatively and qualitatively.
+				<hr>
+			</td>
+			
+		</tr>
+		<tr>
+			<td>
+				<h2>Overall Concept</h2>
+				<br>
+				<img src="images/story.jpg" width=100%/>
+				<hr>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<h2>Network Architecture</h2>
+				<br>
+				<img src="images/net.png" width=100%/>
+				<hr>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<h2>A Result</h2>
+				<br>
+				<img src="images/result.jpg" width=100%/>
+				<hr>
+			</td>
+		</tr>
+		<tr>
+			<td style="font-size: 14px; text-align: left;">
+				<h2>If you find our work useful, please consider citing</h2>
+				<br>
+				<code>
+					@InProceedings{Ho_2021_WACV, <br>
+						author    = {Ho, Man M. and Zhou, Jinjia}, <br>
+						title     = {Deep Preset: Blending and Retouching Photos With Color Style Transfer}, <br>
+						booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)}, <br>
+						month     = {January}, <br>
+						year      = {2021}, <br>
+						pages     = {2113-2121} <br>
+					}
+				</code>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<h2>License</h2>
+				<br>
+				Our code and trained models are for non-commercial uses and research purposes only.
+				<hr>
+			</td>
+		</tr>
+<br>
+</tbody>
+</table>
+<br>
+
+</html>
